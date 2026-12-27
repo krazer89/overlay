@@ -45,3 +45,8 @@ www-apps/glance:
     - generate_go_deps: full
     - upload_artifact: deps.tar.xz
     - ebuild: new.ebuild
+
+sys-fs/linux-apfs-rw:
+  resolver: git
+  options:
+    url: https://github.com/linux-apfs/linux-apfs-rw
